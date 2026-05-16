@@ -1,0 +1,42 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_gradient"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Choose Breathing Exercise"
+        android:textSize="22sp"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btn478"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="🌬 4-7-8 Breathing"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#443B2C"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnBox"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="⬜ Box Breathing"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#805F54"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnEqual"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="🔄 Equal Breathing"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#956B2E"/>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnBreathing" type="id" />
+    <item name="btnTimer" type="id" />
+    <item name="btnBox" type="id" />
+    <item name="btnEqual" type="id" />
+    <item name="btn478" type="id" />
+    <item name="txtTimer" type="id" />
+    <item name="btnStart" type="id" />
+    <item name="btnReset" type="id" />
+</resources>
